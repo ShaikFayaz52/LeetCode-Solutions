@@ -14,10 +14,13 @@ class Solution {
                 end=mid-1;
             }
             else if(nums[mid]<target)
+            {
                 start=mid+1;
+            }
             else  
+            {
                 end=mid-1;
-           
+            }
     
         }
          start=0;
@@ -31,10 +34,13 @@ class Solution {
                 start=mid+1;
             }
             else if(nums[mid]<target)
+            {
                 start=mid+1;
+            }
             else 
+            {
                 end=mid-1;
-          
+            }        
     
         }
        
