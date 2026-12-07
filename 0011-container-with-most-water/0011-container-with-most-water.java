@@ -6,9 +6,9 @@ class Solution {
         int area=0;
         while(left<right)
         {
-            int h=Math.min(a[left],a[right]);
-            int w=right-left;
-            area=Math.max(area,h*w);
+            
+            
+            area=Math.max(area,Math.min(a[left],a[right])*Math.abs(left-right));
             if(a[left]>=a[right])
             {
                 right--;
