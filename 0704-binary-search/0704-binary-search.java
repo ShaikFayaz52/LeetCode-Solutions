@@ -4,15 +4,14 @@ class Solution {
         
         int left=0;
         int right=a.length-1;
-        boolean flag=false;
-        int mid=-1;
+       
+        
         while(left<=right)
         {
-             mid=left+(right-left)/2;
+           int mid=left+(right-left)/2;
             if(a[mid]==target)
             {
-                flag=true;
-                break;
+               return mid;
             }
             else if(a[mid]>target)
             {
@@ -24,10 +23,6 @@ class Solution {
             }
             
         }
-        if(flag==true)
-            return mid;
-        else
-            return -1;
-        
+        return -1;  
     }
 }
