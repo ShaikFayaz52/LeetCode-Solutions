@@ -5,9 +5,6 @@ import java.util.List;
 class Solution {
     public List<List<Integer>> fourSum(int[] a, int target) {
         List<List<Integer>> result = new ArrayList<>();
-        if (a == null || a.length < 4) {
-            return result;
-        }
 
         Arrays.sort(a);
         long targetLong = target;
