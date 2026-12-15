@@ -1,7 +1,8 @@
 class Solution {
     public int lastStoneWeight(int[] stones) 
     {
-        PriorityQueue<Integer> pq=new PriorityQueue<>((a,b)->b-a);
+     PriorityQueue<Integer> pq=new PriorityQueue<>(Collections.reverseOrder());
+     //    PriorityQueue<Integer> pq=new PriorityQueue<>((a,b)->b-a);
         for(int i=0;i<stones.length;i++)
         {
             pq.offer(stones[i]);
