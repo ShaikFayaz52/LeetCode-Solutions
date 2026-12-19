@@ -1,10 +1,10 @@
 class Solution {
-    public int[] buildArray(int[] nums)
+    public int[] buildArray(int[] a)
     {
-        int r[]=new int[nums.length];
-        for(int i=0;i<nums.length;i++)
+        int r[]=new int[a.length];
+        for(int i=0;i<a.length;i++)
         {
-            r[i]=nums[nums[i]];
+            r[i]=a[a[i]];
         }
         return r;
     }
