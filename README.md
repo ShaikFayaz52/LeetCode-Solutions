@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0035-search-insert-position) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0202-happy-number](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0532-k-diff-pairs-in-an-array) |
