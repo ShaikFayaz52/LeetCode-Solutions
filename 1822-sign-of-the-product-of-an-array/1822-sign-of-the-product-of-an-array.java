@@ -3,24 +3,20 @@ class Solution {
     {
         
         int c=0; 
-        for(int i=0;i<a.length;i++)
+        for(int i:a)
         {
-           if(a[i]==0)
-           {
-            return 0;
-           }
-           if(a[i]<0)
+           if(i==0)
+              return 0;
+           
+           if(i<0)
            {
             c++;
            }
         }
         if(c%2==0)
-        {
             return 1;
-        }
         else
-        {
             return -1;
-        }
+        
     }
 }
