@@ -25,12 +25,9 @@ class Solution {
         }
 
         int pos=(count/2)+1;
-        if(head==null)
-        {
-            return head;
-        }
-        else 
-        {   temp=head;
+
+        
+           temp=head;
             for(int i=1;i<pos-1;i++)
             {
                 temp=temp.next;
@@ -39,7 +36,7 @@ class Solution {
               temp.next=temp.next.next;
             else
                 temp.next=null;
-        }
+        
         return head;
     }
 }
