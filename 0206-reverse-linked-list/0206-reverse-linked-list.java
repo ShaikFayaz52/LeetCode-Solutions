@@ -11,26 +11,16 @@
 class Solution {
     public ListNode reverseList(ListNode head) 
     {
+        ListNode prev=null;
         ListNode temp=head;
-        int count=0;
         while(temp!=null)
         {
-            count++;
-            temp=temp.next;
+            ListNode next=temp.next;
+            temp.next=prev;
+            prev=temp;
+            temp=next;
         }
-        int a[]=new int[count];
-        temp=head;
-        for(int i=0;i<count;i++)
-        {
-            a[i]=temp.val;
-            temp=temp.next;
-        }
-        temp=head;
-        for(int i=count-1;i>=0;i--)
-        {
-            temp.val=a[i];
-            temp=temp.next;
-        }
+        head=prev;
      return head;
     }
 }
