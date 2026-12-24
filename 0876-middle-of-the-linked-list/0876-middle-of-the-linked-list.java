@@ -20,8 +20,8 @@ class Solution {
             temp=temp.next;
         }
         temp=head;
-        int middle=count/2+1;
-        for(int i=1;i<middle;i++)
+        int middle=count/2;
+        for(int i=0;i<middle;i++)
         {
             temp=temp.next;
         }
