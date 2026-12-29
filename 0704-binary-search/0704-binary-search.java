@@ -1,28 +1,28 @@
-class Solution {
-    public int search(int[] a, int target) 
-    {
+class Solution 
+{  
+    public int search(int[] nums, int target)
+     {
+        return bs(nums,target,0,nums.length-1);
+     }
+     int bs(int nums[],int target,int start,int end)
+     {
         
-        int left=0;
-        int right=a.length-1;
-       
-        
-        while(left<=right)
-        {
-           int mid=left+(right-left)/2;
-            if(a[mid]==target)
-            {
-               return mid;
-            }
-            else if(a[mid]>target)
-            {
-                right=mid-1;
-            }
-            else if(a[mid]<target)
-            {
-                left=mid+1;
-            }
-            
+        if(start>end)
+        {   
+            return -1;
         }
-        return -1;  
-    }
+            int mid=start+(end-start)/2;
+            if(nums[mid]==target)
+            {
+                return mid;
+            }
+            else if(nums[mid]>target)
+            {
+                return bs(nums,target,start,mid-1);
+            }
+            else
+            {
+                return bs(nums,target,mid+1,end);
+            } 
+     }
 }
