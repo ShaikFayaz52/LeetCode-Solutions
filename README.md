@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
+| [0344-reverse-string](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0678-valid-parenthesis-string](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0709-to-lower-case](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0709-to-lower-case) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0202-happy-number](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0202-happy-number) |
+| [0344-reverse-string](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0876-middle-of-the-linked-list](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
