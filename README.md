@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0342-power-of-four](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0342-power-of-four) |
 ## Recursion
 |  |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0169-majority-element) |
@@ -295,4 +297,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
