@@ -14,18 +14,14 @@ class Solution {
             outerarray.add(new ArrayList<>(innerarray));
             return;
         }
-      innerarray.add(nums[i]);
+        innerarray.add(nums[i]);
         fun(nums,i+1,innerarray,outerarray);
         
-             
-       
-        
-        innerarray.remove(innerarray.size()-1);
         while(i<nums.length-1 && nums[i]==nums[i+1] )
                {
                  i++;
                }
-                fun(nums,i+1,innerarray,outerarray);
+               innerarray.remove(innerarray.size()-1);
+        fun(nums,i+1,innerarray,outerarray);
     }
-    
 }
