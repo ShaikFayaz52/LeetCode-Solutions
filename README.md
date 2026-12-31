@@ -301,4 +301,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0090-subsets-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
