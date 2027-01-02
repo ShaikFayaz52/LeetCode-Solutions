@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0709-to-lower-case](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0709-to-lower-case) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3894-traffic-signal-color](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Stack
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0347-top-k-frequent-elements](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/0532-k-diff-pairs-in-an-array) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/ShaikFayaz52/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
